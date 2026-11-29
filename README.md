@@ -99,16 +99,16 @@ Building systems that operate at the edge — from bare-metal embedded firmware 
 <!-- HISTORY_START -->
 ### 📅 On This Day
 
-**November 28 — 2016:** LaMia Flight 2933 crashed near Medellín, Colombia, killing 71 people, many of whom were players from Chapecoense Football Club.  
-🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/LaMia_Flight_2933)
+**November 29 — 2012:** In resolution 67/19, the United Nations General Assembly voted to accord the status of a non-member observer state to Palestine.  
+🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/United_Nations_General_Assembly_resolution_67%2F19)
 <details>
 <summary>🇹🇷 Türkçe Çevirisi</summary>
 
-**November 28 — 2016: LaMia Flight 2933 crashed near Medellín, Colombia, killing 71 people, many of whom were players from Chapecoense Football Club.**
+**November 29 — 2012: In resolution 67/19, the United Nations General Assembly voted to accord the status of a non-member observer state to Palestine.**
 
 </details>
 
-*Updated: 2026-11-28 23:07 UTC*
+*Updated: 2026-11-29 19:41 UTC*
 <!-- HISTORY_END -->
 
 ---
