@@ -108,7 +108,7 @@ Building systems that operate at the edge — from bare-metal embedded firmware 
 
 </details>
 
-*Updated: 2026-11-29 19:41 UTC*
+*Updated: 2026-11-29 23:31 UTC*
 <!-- HISTORY_END -->
 
 ---
