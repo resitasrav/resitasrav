@@ -99,16 +99,16 @@ Building systems that operate at the edge — from bare-metal embedded firmware 
 <!-- HISTORY_START -->
 ### 📅 On This Day
 
-**November 29 — 2012:** In resolution 67/19, the United Nations General Assembly voted to accord the status of a non-member observer state to Palestine.  
-🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/United_Nations_General_Assembly_resolution_67%2F19)
+**November 30 — 2021:** Barbados became a republic, with Sandra Mason (pictured) taking office as the inaugural President of Barbados.  
+🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/Republicanism_in_Barbados)
 <details>
 <summary>🇹🇷 Türkçe Çevirisi</summary>
 
-**November 29 — 2012: In resolution 67/19, the United Nations General Assembly voted to accord the status of a non-member observer state to Palestine.**
+**November 30 — 2021: Barbados became a republic, with Sandra Mason (pictured) taking office as the inaugural President of Barbados.**
 
 </details>
 
-*Updated: 2026-11-29 23:31 UTC*
+*Updated: 2026-11-30 17:48 UTC*
 <!-- HISTORY_END -->
 
 ---
