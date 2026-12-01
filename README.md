@@ -99,16 +99,16 @@ Building systems that operate at the edge — from bare-metal embedded firmware 
 <!-- HISTORY_START -->
 ### 📅 On This Day
 
-**November 30 — 2021:** Barbados became a republic, with Sandra Mason (pictured) taking office as the inaugural President of Barbados.  
-🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/Republicanism_in_Barbados)
+**December 01 — 2019:** Vivianne Miedema scored six goals and had four assists for Arsenal W.F.C. in their 11–1 victory over Bristol City W.F.C., which broke the record for the most goals scored in a FA Women's Super League match.  
+🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/Vivianne_Miedema)
 <details>
 <summary>🇹🇷 Türkçe Çevirisi</summary>
 
-**November 30 — 2021: Barbados became a republic, with Sandra Mason (pictured) taking office as the inaugural President of Barbados.**
+**December 01 — 2019: Vivianne Miedema scored six goals and had four assists for Arsenal W.F.C. in their 11–1 victory over Bristol City W.F.C., which broke the record for the most goals scored in a FA Women's Super League match.**
 
 </details>
 
-*Updated: 2026-11-30 17:48 UTC*
+*Updated: 2026-12-01 00:36 UTC*
 <!-- HISTORY_END -->
 
 ---
