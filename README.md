@@ -99,16 +99,16 @@ Building systems that operate at the edge — from bare-metal embedded firmware 
 <!-- HISTORY_START -->
 ### 📅 On This Day
 
-**December 01 — 2019:** Vivianne Miedema scored six goals and had four assists for Arsenal W.F.C. in their 11–1 victory over Bristol City W.F.C., which broke the record for the most goals scored in a FA Women's Super League match.  
-🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/Vivianne_Miedema)
+**December 02 — 2016:** A fire broke out at an illegally converted warehouse in Oakland, California, killing 36 people.  
+🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/Ghost_Ship_warehouse_fire)
 <details>
 <summary>🇹🇷 Türkçe Çevirisi</summary>
 
-**December 01 — 2019: Vivianne Miedema scored six goals and had four assists for Arsenal W.F.C. in their 11–1 victory over Bristol City W.F.C., which broke the record for the most goals scored in a FA Women's Super League match.**
+**December 02 — 2016: A fire broke out at an illegally converted warehouse in Oakland, California, killing 36 people.**
 
 </details>
 
-*Updated: 2026-12-01 08:09 UTC*
+*Updated: 2026-12-02 14:42 UTC*
 <!-- HISTORY_END -->
 
 ---
