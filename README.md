@@ -99,16 +99,16 @@ Building systems that operate at the edge — from bare-metal embedded firmware 
 <!-- HISTORY_START -->
 ### 📅 On This Day
 
-**December 02 — 2016:** A fire broke out at an illegally converted warehouse in Oakland, California, killing 36 people.  
-🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/Ghost_Ship_warehouse_fire)
+**December 03 — 2024:** South Korean President Yoon Suk Yeol (pictured) declares martial law.  
+🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/Yoon_Suk_Yeol)
 <details>
 <summary>🇹🇷 Türkçe Çevirisi</summary>
 
-**December 02 — 2016: A fire broke out at an illegally converted warehouse in Oakland, California, killing 36 people.**
+**December 03 — 2024: South Korean President Yoon Suk Yeol (pictured) declares martial law.**
 
 </details>
 
-*Updated: 2026-12-02 14:42 UTC*
+*Updated: 2026-12-03 05:54 UTC*
 <!-- HISTORY_END -->
 
 ---
