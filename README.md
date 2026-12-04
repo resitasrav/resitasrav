@@ -99,16 +99,16 @@ Building systems that operate at the edge — from bare-metal embedded firmware 
 <!-- HISTORY_START -->
 ### 📅 On This Day
 
-**December 03 — 2024:** South Korean President Yoon Suk Yeol (pictured) declares martial law.  
-🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/Yoon_Suk_Yeol)
+**December 04 — 2017:** "Il Canto degli Italiani", a patriotic song written by Goffredo Mameli and set to music by Michele Novaro in 1847, officially became the national anthem of Italy.  
+🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/Canto_degli_italiani)
 <details>
 <summary>🇹🇷 Türkçe Çevirisi</summary>
 
-**December 03 — 2024: South Korean President Yoon Suk Yeol (pictured) declares martial law.**
+**December 04 — 2017: "Il Canto degli Italiani", a patriotic song written by Goffredo Mameli and set to music by Michele Novaro in 1847, officially became the national anthem of Italy.**
 
 </details>
 
-*Updated: 2026-12-03 19:09 UTC*
+*Updated: 2026-12-04 06:34 UTC*
 <!-- HISTORY_END -->
 
 ---
