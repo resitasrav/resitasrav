@@ -21,8 +21,8 @@ Building systems that operate at the edge — from bare-metal embedded firmware 
 | | |
 |:---|:---|
 | 🎓 | Computer Engineering Student |
-| 🛰️ | Autonomous systems — PX4, MAVLink, SITL |
-| 💾 | Embedded firmware — STM32, RTOS, C/C++ |
+| 🛰️ | Autonomous systems — PX4, MAVLink, SITL-HITL |
+| 💾 | Embedded firmware — STM32, RTOS-ROS2, C/C++ |
 | ⚙️ | Backend infrastructure — Django, REST APIs, Docker |
 | 📍 | Turkey |
 
@@ -31,8 +31,8 @@ Building systems that operate at the edge — from bare-metal embedded firmware 
 ## 🎯 Current Focus
 
 ```text
-▸ Drone autonomy     — PX4 Autopilot · MAVLink protocols · Gazebo SITL
-▸ Embedded systems   — STM32 bare-metal · FreeRTOS · real-time constraints
+▸ Drone autonomy     — PX4 Autopilot · MAVLink protocols · Gazebo SITL-HITL
+▸ Embedded systems   — STM32 bare-metal · FreeRTOS · real-time constraints -ROS2 
 ▸ Backend            — Django REST APIs · containerized deployments
 ```
 
