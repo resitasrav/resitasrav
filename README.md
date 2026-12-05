@@ -99,16 +99,16 @@ Building systems that operate at the edge — from bare-metal embedded firmware 
 <!-- HISTORY_START -->
 ### 📅 On This Day
 
-**December 04 — 2017:** "Il Canto degli Italiani", a patriotic song written by Goffredo Mameli and set to music by Michele Novaro in 1847, officially became the national anthem of Italy.  
-🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/Canto_degli_italiani)
+**December 05 — 2013:** Militants attacked a Defense Ministry compound in Sanaa, Yemen, killing at least 56 people and injuring 200 others.  
+🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/2013_Yemeni_Ministry_of_Defense_attack)
 <details>
 <summary>🇹🇷 Türkçe Çevirisi</summary>
 
-**December 04 — 2017: "Il Canto degli Italiani", a patriotic song written by Goffredo Mameli and set to music by Michele Novaro in 1847, officially became the national anthem of Italy.**
+**December 05 — 2013: Militants attacked a Defense Ministry compound in Sanaa, Yemen, killing at least 56 people and injuring 200 others.**
 
 </details>
 
-*Updated: 2026-12-04 20:02 UTC*
+*Updated: 2026-12-05 00:22 UTC*
 <!-- HISTORY_END -->
 
 ---
