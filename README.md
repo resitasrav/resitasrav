@@ -99,16 +99,16 @@ Building systems that operate at the edge — from bare-metal embedded firmware 
 <!-- HISTORY_START -->
 ### 📅 On This Day
 
-**December 05 — 2013:** Militants attacked a Defense Ministry compound in Sanaa, Yemen, killing at least 56 people and injuring 200 others.  
-🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/2013_Yemeni_Ministry_of_Defense_attack)
+**December 06 — 2017:** Under President Donald Trump, the United States government officially recognized Jerusalem as the capital of Israel.  
+🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/Donald_Trump)
 <details>
 <summary>🇹🇷 Türkçe Çevirisi</summary>
 
-**December 05 — 2013: Militants attacked a Defense Ministry compound in Sanaa, Yemen, killing at least 56 people and injuring 200 others.**
+**December 06 — 2017: Under President Donald Trump, the United States government officially recognized Jerusalem as the capital of Israel.**
 
 </details>
 
-*Updated: 2026-12-05 23:37 UTC*
+*Updated: 2026-12-06 14:53 UTC*
 <!-- HISTORY_END -->
 
 ---
