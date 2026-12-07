@@ -99,16 +99,16 @@ Building systems that operate at the edge — from bare-metal embedded firmware 
 <!-- HISTORY_START -->
 ### 📅 On This Day
 
-**December 06 — 2017:** Under President Donald Trump, the United States government officially recognized Jerusalem as the capital of Israel.  
-🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/Donald_Trump)
+**December 07 — 2015:** The JAXA space probe Akatsuki  entered into orbit around Venus to study the planet's atmosphere, five years after its first attempt failed.  
+🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/JAXA)
 <details>
 <summary>🇹🇷 Türkçe Çevirisi</summary>
 
-**December 06 — 2017: Under President Donald Trump, the United States government officially recognized Jerusalem as the capital of Israel.**
+**December 07 — 2015: The JAXA space probe Akatsuki  entered into orbit around Venus to study the planet's atmosphere, five years after its first attempt failed.**
 
 </details>
 
-*Updated: 2026-12-06 23:45 UTC*
+*Updated: 2026-12-07 17:53 UTC*
 <!-- HISTORY_END -->
 
 ---
