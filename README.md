@@ -99,16 +99,16 @@ Building systems that operate at the edge — from bare-metal embedded firmware 
 <!-- HISTORY_START -->
 ### 📅 On This Day
 
-**December 07 — 2015:** The JAXA space probe Akatsuki  entered into orbit around Venus to study the planet's atmosphere, five years after its first attempt failed.  
-🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/JAXA)
+**December 08 — 2024:** The Syrian civil war ended when Bashar al-Assad's party, the Syrian Ba'ath Party, surrendered to the Syrian opposition.  
+🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/Syrian_civil_war)
 <details>
 <summary>🇹🇷 Türkçe Çevirisi</summary>
 
-**December 07 — 2015: The JAXA space probe Akatsuki  entered into orbit around Venus to study the planet's atmosphere, five years after its first attempt failed.**
+**December 08 — 2024: The Syrian civil war ended when Bashar al-Assad's party, the Syrian Ba'ath Party, surrendered to the Syrian opposition.**
 
 </details>
 
-*Updated: 2026-12-07 17:53 UTC*
+*Updated: 2026-12-08 00:56 UTC*
 <!-- HISTORY_END -->
 
 ---
