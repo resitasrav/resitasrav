@@ -99,16 +99,16 @@ Building systems that operate at the edge — from bare-metal embedded firmware 
 <!-- HISTORY_START -->
 ### 📅 On This Day
 
-**December 08 — 2024:** The Syrian civil war ended when Bashar al-Assad's party, the Syrian Ba'ath Party, surrendered to the Syrian opposition.  
-🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/Syrian_civil_war)
+**December 09 — 2022:** Members of the European Parliament, including Vice President Eva Kaili (pictured), and their associates were arrested in connection with the Qatar corruption scandal.  
+🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/Member_of_the_European_Parliament)
 <details>
 <summary>🇹🇷 Türkçe Çevirisi</summary>
 
-**December 08 — 2024: The Syrian civil war ended when Bashar al-Assad's party, the Syrian Ba'ath Party, surrendered to the Syrian opposition.**
+**December 09 — 2022: Members of the European Parliament, including Vice President Eva Kaili (pictured), and their associates were arrested in connection with the Qatar corruption scandal.**
 
 </details>
 
-*Updated: 2026-12-08 22:45 UTC*
+*Updated: 2026-12-09 03:03 UTC*
 <!-- HISTORY_END -->
 
 ---
