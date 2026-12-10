@@ -99,16 +99,16 @@ Building systems that operate at the edge — from bare-metal embedded firmware 
 <!-- HISTORY_START -->
 ### 📅 On This Day
 
-**December 09 — 2022:** Members of the European Parliament, including Vice President Eva Kaili (pictured), and their associates were arrested in connection with the Qatar corruption scandal.  
-🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/Member_of_the_European_Parliament)
+**December 10 — 2021:** A tornado struck an Amazon warehouse in Edwardsville, Illinois, US, during a period of increased holiday demand, killing six sheltering workers.  
+🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/Edwardsville_Amazon_warehouse_collapse)
 <details>
 <summary>🇹🇷 Türkçe Çevirisi</summary>
 
-**December 09 — 2022: Members of the European Parliament, including Vice President Eva Kaili (pictured), and their associates were arrested in connection with the Qatar corruption scandal.**
+**December 10 — 2021: A tornado struck an Amazon warehouse in Edwardsville, Illinois, US, during a period of increased holiday demand, killing six sheltering workers.**
 
 </details>
 
-*Updated: 2026-12-09 19:41 UTC*
+*Updated: 2026-12-10 07:14 UTC*
 <!-- HISTORY_END -->
 
 ---
