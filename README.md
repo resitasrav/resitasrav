@@ -99,16 +99,16 @@ Building systems that operate at the edge — from bare-metal embedded firmware 
 <!-- HISTORY_START -->
 ### 📅 On This Day
 
-**December 10 — 2021:** A tornado struck an Amazon warehouse in Edwardsville, Illinois, US, during a period of increased holiday demand, killing six sheltering workers.  
-🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/Edwardsville_Amazon_warehouse_collapse)
+**December 11 — 2024:** Urfan Sharif and Beinash Batool were found guilty of the murder of Sara Sharif, and were sentenced to life imprisonment.  
+🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/Murder_of_Sara_Sharif)
 <details>
 <summary>🇹🇷 Türkçe Çevirisi</summary>
 
-**December 10 — 2021: A tornado struck an Amazon warehouse in Edwardsville, Illinois, US, during a period of increased holiday demand, killing six sheltering workers.**
+**December 11 — 2024: Urfan Sharif and Beinash Batool were found guilty of the murder of Sara Sharif, and were sentenced to life imprisonment.**
 
 </details>
 
-*Updated: 2026-12-10 21:38 UTC*
+*Updated: 2026-12-11 04:57 UTC*
 <!-- HISTORY_END -->
 
 ---
