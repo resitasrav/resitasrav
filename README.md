@@ -99,16 +99,16 @@ Building systems that operate at the edge — from bare-metal embedded firmware 
 <!-- HISTORY_START -->
 ### 📅 On This Day
 
-**December 11 — 2024:** Urfan Sharif and Beinash Batool were found guilty of the murder of Sara Sharif, and were sentenced to life imprisonment.  
-🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/Murder_of_Sara_Sharif)
+**December 12 — 2012:** North Korea made its first successful satellite launch, as Kwangmyŏngsŏng-3 Unit 2 reached orbit.  
+🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/Kwangmy%C5%8Fngs%C5%8Fng-3_Unit_2)
 <details>
 <summary>🇹🇷 Türkçe Çevirisi</summary>
 
-**December 11 — 2024: Urfan Sharif and Beinash Batool were found guilty of the murder of Sara Sharif, and were sentenced to life imprisonment.**
+**December 12 — 2012: North Korea made its first successful satellite launch, as Kwangmyŏngsŏng-3 Unit 2 reached orbit.**
 
 </details>
 
-*Updated: 2026-12-11 08:44 UTC*
+*Updated: 2026-12-12 04:44 UTC*
 <!-- HISTORY_END -->
 
 ---
