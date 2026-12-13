@@ -99,16 +99,16 @@ Building systems that operate at the edge — from bare-metal embedded firmware 
 <!-- HISTORY_START -->
 ### 📅 On This Day
 
-**December 12 — 2012:** North Korea made its first successful satellite launch, as Kwangmyŏngsŏng-3 Unit 2 reached orbit.  
-🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/Kwangmy%C5%8Fngs%C5%8Fng-3_Unit_2)
+**December 13 — 2019:** Jo Swinson (pictured) steps down as Leader of the Liberal Democrats after losing her seat in the 2019 general election making her tenure the shortest in the party's history.  
+🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/Jo_Swinson)
 <details>
 <summary>🇹🇷 Türkçe Çevirisi</summary>
 
-**December 12 — 2012: North Korea made its first successful satellite launch, as Kwangmyŏngsŏng-3 Unit 2 reached orbit.**
+**December 13 — 2019: Jo Swinson (pictured) steps down as Leader of the Liberal Democrats after losing her seat in the 2019 general election making her tenure the shortest in the party's history.**
 
 </details>
 
-*Updated: 2026-12-12 21:16 UTC*
+*Updated: 2026-12-13 07:12 UTC*
 <!-- HISTORY_END -->
 
 ---
