@@ -99,16 +99,16 @@ Building systems that operate at the edge — from bare-metal embedded firmware 
 <!-- HISTORY_START -->
 ### 📅 On This Day
 
-**December 13 — 2019:** Jo Swinson (pictured) steps down as Leader of the Liberal Democrats after losing her seat in the 2019 general election making her tenure the shortest in the party's history.  
-🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/Jo_Swinson)
+**December 14 — 2025:** Filmmakers Rob Reiner and Michele Singer Reiner are stabbed to death in their Brentwood, Los Angeles residence.  
+🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/Rob_Reiner)
 <details>
 <summary>🇹🇷 Türkçe Çevirisi</summary>
 
-**December 13 — 2019: Jo Swinson (pictured) steps down as Leader of the Liberal Democrats after losing her seat in the 2019 general election making her tenure the shortest in the party's history.**
+**December 14 — 2025: Filmmakers Rob Reiner and Michele Singer Reiner are stabbed to death in their Brentwood, Los Angeles residence.**
 
 </details>
 
-*Updated: 2026-12-13 20:37 UTC*
+*Updated: 2026-12-14 02:52 UTC*
 <!-- HISTORY_END -->
 
 ---
