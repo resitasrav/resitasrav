@@ -99,16 +99,16 @@ Building systems that operate at the edge — from bare-metal embedded firmware 
 <!-- HISTORY_START -->
 ### 📅 On This Day
 
-**December 14 — 2025:** Filmmakers Rob Reiner and Michele Singer Reiner are stabbed to death in their Brentwood, Los Angeles residence.  
-🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/Rob_Reiner)
+**December 15 — 2019:** Citizenship Amendment Act protests: 10 to 15 local women blockaded a major road in Delhi, India, to protest the exclusion of Muslims from the amended Citizenship Act.  
+🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/Citizenship_Amendment_Act_protests)
 <details>
 <summary>🇹🇷 Türkçe Çevirisi</summary>
 
-**December 14 — 2025: Filmmakers Rob Reiner and Michele Singer Reiner are stabbed to death in their Brentwood, Los Angeles residence.**
+**December 15 — 2019: Citizenship Amendment Act protests: 10 to 15 local women blockaded a major road in Delhi, India, to protest the exclusion of Muslims from the amended Citizenship Act.**
 
 </details>
 
-*Updated: 2026-12-14 23:55 UTC*
+*Updated: 2026-12-15 09:05 UTC*
 <!-- HISTORY_END -->
 
 ---
