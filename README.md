@@ -99,16 +99,16 @@ Building systems that operate at the edge — from bare-metal embedded firmware 
 <!-- HISTORY_START -->
 ### 📅 On This Day
 
-**December 15 — 2019:** Citizenship Amendment Act protests: 10 to 15 local women blockaded a major road in Delhi, India, to protest the exclusion of Muslims from the amended Citizenship Act.  
-🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/Citizenship_Amendment_Act_protests)
+**December 16 — 2014:** A hostage crisis in a Lindt chocolate café in Martin Place, Sydney, Australia, ended with police storming the building, killing the perpetrator and one of the hostages.  
+🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/Lindt_Cafe_siege)
 <details>
 <summary>🇹🇷 Türkçe Çevirisi</summary>
 
-**December 15 — 2019: Citizenship Amendment Act protests: 10 to 15 local women blockaded a major road in Delhi, India, to protest the exclusion of Muslims from the amended Citizenship Act.**
+**December 16 — 2014: A hostage crisis in a Lindt chocolate café in Martin Place, Sydney, Australia, ended with police storming the building, killing the perpetrator and one of the hostages.**
 
 </details>
 
-*Updated: 2026-12-15 13:35 UTC*
+*Updated: 2026-12-16 01:44 UTC*
 <!-- HISTORY_END -->
 
 ---
