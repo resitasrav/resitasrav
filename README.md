@@ -99,16 +99,16 @@ Building systems that operate at the edge — from bare-metal embedded firmware 
 <!-- HISTORY_START -->
 ### 📅 On This Day
 
-**December 16 — 2014:** A hostage crisis in a Lindt chocolate café in Martin Place, Sydney, Australia, ended with police storming the building, killing the perpetrator and one of the hostages.  
-🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/Lindt_Cafe_siege)
+**December 17 — 2021:** a psychiatric clinic was deliberately set on fire in Osaka, Japan killing 26 people.  
+🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/2021_Osaka_building_fire)
 <details>
 <summary>🇹🇷 Türkçe Çevirisi</summary>
 
-**December 16 — 2014: A hostage crisis in a Lindt chocolate café in Martin Place, Sydney, Australia, ended with police storming the building, killing the perpetrator and one of the hostages.**
+**December 17 — 2021: a psychiatric clinic was deliberately set on fire in Osaka, Japan killing 26 people.**
 
 </details>
 
-*Updated: 2026-12-16 23:38 UTC*
+*Updated: 2026-12-17 12:05 UTC*
 <!-- HISTORY_END -->
 
 ---
