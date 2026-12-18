@@ -99,16 +99,16 @@ Building systems that operate at the edge — from bare-metal embedded firmware 
 <!-- HISTORY_START -->
 ### 📅 On This Day
 
-**December 17 — 2021:** a psychiatric clinic was deliberately set on fire in Osaka, Japan killing 26 people.  
-🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/2021_Osaka_building_fire)
+**December 18 — 2023:** A series of mass protests began in Belgrade, Serbia, alleging electoral irregularities in the Serbian parliament and Belgrade city assembly elections.  
+🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/2023_Serbian_election_protests)
 <details>
 <summary>🇹🇷 Türkçe Çevirisi</summary>
 
-**December 17 — 2021: a psychiatric clinic was deliberately set on fire in Osaka, Japan killing 26 people.**
+**December 18 — 2023: A series of mass protests began in Belgrade, Serbia, alleging electoral irregularities in the Serbian parliament and Belgrade city assembly elections.**
 
 </details>
 
-*Updated: 2026-12-17 21:38 UTC*
+*Updated: 2026-12-18 11:46 UTC*
 <!-- HISTORY_END -->
 
 ---
