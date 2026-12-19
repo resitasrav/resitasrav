@@ -99,16 +99,16 @@ Building systems that operate at the edge — from bare-metal embedded firmware 
 <!-- HISTORY_START -->
 ### 📅 On This Day
 
-**December 18 — 2023:** A series of mass protests began in Belgrade, Serbia, alleging electoral irregularities in the Serbian parliament and Belgrade city assembly elections.  
-🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/2023_Serbian_election_protests)
+**December 19 — 2016:** Andrei Karlov, Russia's ambassador to Turkey, was assassinated at an art gallery in Ankara.  
+🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/Andrei_Karlov)
 <details>
 <summary>🇹🇷 Türkçe Çevirisi</summary>
 
-**December 18 — 2023: A series of mass protests began in Belgrade, Serbia, alleging electoral irregularities in the Serbian parliament and Belgrade city assembly elections.**
+**December 19 — 2016: Andrei Karlov, Russia's ambassador to Turkey, was assassinated at an art gallery in Ankara.**
 
 </details>
 
-*Updated: 2026-12-18 21:26 UTC*
+*Updated: 2026-12-19 11:14 UTC*
 <!-- HISTORY_END -->
 
 ---
