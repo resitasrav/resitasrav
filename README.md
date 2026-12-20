@@ -99,16 +99,16 @@ Building systems that operate at the edge — from bare-metal embedded firmware 
 <!-- HISTORY_START -->
 ### 📅 On This Day
 
-**December 19 — 2016:** Andrei Karlov, Russia's ambassador to Turkey, was assassinated at an art gallery in Ankara.  
-🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/Andrei_Karlov)
+**December 20 — 2007:** Pablo Picasso's Portrait of Suzanne Bloch was stolen from the São Paulo Museum of Art before being recovered about three weeks later.  
+🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/Pablo_Picasso)
 <details>
 <summary>🇹🇷 Türkçe Çevirisi</summary>
 
-**December 19 — 2016: Andrei Karlov, Russia's ambassador to Turkey, was assassinated at an art gallery in Ankara.**
+**December 20 — 2007: Pablo Picasso's Portrait of Suzanne Bloch was stolen from the São Paulo Museum of Art before being recovered about three weeks later.**
 
 </details>
 
-*Updated: 2026-12-19 16:13 UTC*
+*Updated: 2026-12-20 11:23 UTC*
 <!-- HISTORY_END -->
 
 ---
