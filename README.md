@@ -99,16 +99,16 @@ Building systems that operate at the edge — from bare-metal embedded firmware 
 <!-- HISTORY_START -->
 ### 📅 On This Day
 
-**December 20 — 2007:** Pablo Picasso's Portrait of Suzanne Bloch was stolen from the São Paulo Museum of Art before being recovered about three weeks later.  
-🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/Pablo_Picasso)
+**December 21 — 2018:** Operatives of the British Special Boat Service boarded the container ship Grande Tema in the Thames Estuary to detain four stowaways who had threatened the crew.  
+🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/Special_Boat_Service)
 <details>
 <summary>🇹🇷 Türkçe Çevirisi</summary>
 
-**December 20 — 2007: Pablo Picasso's Portrait of Suzanne Bloch was stolen from the São Paulo Museum of Art before being recovered about three weeks later.**
+**December 21 — 2018: Operatives of the British Special Boat Service boarded the container ship Grande Tema in the Thames Estuary to detain four stowaways who had threatened the crew.**
 
 </details>
 
-*Updated: 2026-12-20 20:56 UTC*
+*Updated: 2026-12-21 20:33 UTC*
 <!-- HISTORY_END -->
 
 ---
