@@ -99,16 +99,16 @@ Building systems that operate at the edge — from bare-metal embedded firmware 
 <!-- HISTORY_START -->
 ### 📅 On This Day
 
-**December 21 — 2018:** Operatives of the British Special Boat Service boarded the container ship Grande Tema in the Thames Estuary to detain four stowaways who had threatened the crew.  
-🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/Special_Boat_Service)
+**December 22 — 2018:** A tsunami, triggered by the partial collapse of Anak Krakatoa, killed 426 people and injured over 14,000 in coastal areas of Indonesia.  
+🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/2018_Sunda_Strait_tsunami)
 <details>
 <summary>🇹🇷 Türkçe Çevirisi</summary>
 
-**December 21 — 2018: Operatives of the British Special Boat Service boarded the container ship Grande Tema in the Thames Estuary to detain four stowaways who had threatened the crew.**
+**December 22 — 2018: A tsunami, triggered by the partial collapse of Anak Krakatoa, killed 426 people and injured over 14,000 in coastal areas of Indonesia.**
 
 </details>
 
-*Updated: 2026-12-21 23:55 UTC*
+*Updated: 2026-12-22 13:12 UTC*
 <!-- HISTORY_END -->
 
 ---
