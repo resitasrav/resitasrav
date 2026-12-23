@@ -99,16 +99,16 @@ Building systems that operate at the edge — from bare-metal embedded firmware 
 <!-- HISTORY_START -->
 ### 📅 On This Day
 
-**December 22 — 2018:** A tsunami, triggered by the partial collapse of Anak Krakatoa, killed 426 people and injured over 14,000 in coastal areas of Indonesia.  
-🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/2018_Sunda_Strait_tsunami)
+**December 23 — 2008:** The Guinean military engineered a coup d'état, announcing that it planned to rule the country for two years prior to a new presidential election.  
+🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/Republic_of_Guinea_Armed_Forces)
 <details>
 <summary>🇹🇷 Türkçe Çevirisi</summary>
 
-**December 22 — 2018: A tsunami, triggered by the partial collapse of Anak Krakatoa, killed 426 people and injured over 14,000 in coastal areas of Indonesia.**
+**December 23 — 2008: The Guinean military engineered a coup d'état, announcing that it planned to rule the country for two years prior to a new presidential election.**
 
 </details>
 
-*Updated: 2026-12-22 22:38 UTC*
+*Updated: 2026-12-23 12:53 UTC*
 <!-- HISTORY_END -->
 
 ---
