@@ -99,16 +99,16 @@ Building systems that operate at the edge — from bare-metal embedded firmware 
 <!-- HISTORY_START -->
 ### 📅 On This Day
 
-**December 23 — 2008:** The Guinean military engineered a coup d'état, announcing that it planned to rule the country for two years prior to a new presidential election.  
-🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/Republic_of_Guinea_Armed_Forces)
+**December 24 — 2021:** Burmese military forces killed at least 40 civilians during the Mo So massacre in Kayah State, Myanmar.  
+🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/Tatmadaw)
 <details>
 <summary>🇹🇷 Türkçe Çevirisi</summary>
 
-**December 23 — 2008: The Guinean military engineered a coup d'état, announcing that it planned to rule the country for two years prior to a new presidential election.**
+**December 24 — 2021: Burmese military forces killed at least 40 civilians during the Mo So massacre in Kayah State, Myanmar.**
 
 </details>
 
-*Updated: 2026-12-23 22:25 UTC*
+*Updated: 2026-12-24 12:57 UTC*
 <!-- HISTORY_END -->
 
 ---
