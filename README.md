@@ -24,7 +24,7 @@ Building systems that operate at the edge — from bare-metal embedded firmware 
 | 🛰️ | Autonomous systems — PX4, MAVLink, SITL-HITL |
 | 💾 | Embedded firmware — STM32, RTOS-ROS2, C/C++ |
 | ⚙️ | Backend infrastructure — Django, REST APIs, Docker |
-| 📍 | Turkey |
+| 📍 | Türkiye |
 
 ---
 
