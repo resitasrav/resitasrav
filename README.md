@@ -1,132 +1,259 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&pause=1000&color=3B82F6&center=true&vCenter=true&random=false&width=620&lines=Hi+%F0%9F%91%8B+I'm+Re%C5%9Fit+ASRAV!;Computer+Engineering+Student;Drone+%26+Autonomous+Systems;Embedded+%7C+Backend+%7C+Robotics" alt="Typing SVG" />
+# Reşit ASRAV
+
+**I build autonomous aerial & underwater software, real-time embedded firmware, and backend web systems.**
+
+<sub>Computer Engineering Student · Bursa Technical University · Türkiye</sub>
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-resitasrav-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/resitasrav)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-resitasrav-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/resitasrav)
 [![Email](https://img.shields.io/badge/Email-resitasrav%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:resitasrav@gmail.com)
-[![Resume](https://img.shields.io/badge/Resume-PDF-555?style=flat-square&logo=adobeacrobatreader&logoColor=white)](https://github.com/resitasrav/resitasrav/raw/main/ResitAsrav_CV.pdf)
+[![Resume](https://img.shields.io/badge/Resume-PDF-24292F?style=flat-square&logo=adobeacrobatreader&logoColor=white)](https://github.com/resitasrav/resitasrav/raw/main/ResitAsrav_CV.pdf)
 [![Profile Views](https://komarev.com/ghpvc/?username=resitasrav&style=flat-square&color=3B82F6&label=Profile+Views)](https://github.com/resitasrav)
 
 </div>
 
 ---
 
-## 👨‍💻 About
+## Focus
 
-Computer Engineering student focused on the convergence of hardware and software.  
-Building systems that operate at the edge — from bare-metal embedded firmware to autonomous aerial platforms.
-
-| | |
-|:---|:---|
-| 🎓 | Computer Engineering Student |
-| 🛰️ | Autonomous systems — PX4, MAVLink, SITL-HITL |
-| 💾 | Embedded firmware — STM32, RTOS-ROS2, C/C++ |
-| ⚙️ | Backend infrastructure — Django, REST APIs, Docker |
-| 📍 | Türkiye |
+- **Autonomous Systems** — Mission simulation, control, and vehicle modeling for UAV & AUV platforms (`PX4`, `ArduSub`, `ArduPilot`, `MAVLink`, `ROS 2`, `Gazebo`).
+- **Embedded & Real-Time** — Bare-metal firmware, real-time scheduling, and hardware interfacing (`STM32`, `FreeRTOS`, `C/C++`, `Arduino`, `Orange Pi`).
+- **Web & Backend** — Structured REST APIs, database-backed automation platforms, and containerized deployments (`Django`, `PostgreSQL`, `MySQL`, `Docker`).
+- **Recognition** — 3rd Place, **TREX Artificial Intelligence Hackathon** (2026).
 
 ---
 
-## 🎯 Current Focus
+## Selected Work
 
-```text
-▸ Drone autonomy     — PX4 Autopilot · MAVLink protocols · Gazebo SITL-HITL
-▸ Embedded systems   — STM32 bare-metal · FreeRTOS · real-time constraints -ROS2 
-▸ Backend            — Django REST APIs · containerized deployments
-```
+<!-- TIP: Pinned repolarını hazırladıkça proje adlarına doğrudan repo linki ekleyebilirsin -->
 
----
-
-## 🛠️ Tech Stack
-
-<details>
-<summary><b>Languages</b></summary>
-<br>
-
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-
-</details>
-
-<details>
-<summary><b>Embedded &amp; Autonomous Systems</b></summary>
-<br>
-
-![PX4](https://img.shields.io/badge/PX4-0B2949?style=flat-square)
-![MAVLink](https://img.shields.io/badge/MAVLink-0073C6?style=flat-square)
-![STM32](https://img.shields.io/badge/STM32-03234B?style=flat-square)
-![FreeRTOS](https://img.shields.io/badge/FreeRTOS-8B0000?style=flat-square)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
-![Gazebo](https://img.shields.io/badge/Gazebo-FFB300?style=flat-square)
-![Orange Pi](https://img.shields.io/badge/Orange_Pi-FF6600?style=flat-square)
-
-</details>
-
-<details>
-<summary><b>Backend &amp; Infrastructure</b></summary>
-<br>
-
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-0db7ed?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white)
-
-</details>
+| Project / Team | Domain | Summary |
+| :--- | :--- | :--- |
+| **SARA Underwater Team (BTÜ MATRO)** | Autonomous AUV | Vehicle modeling and underwater simulation pipelines built with `ArduSub`, `Gazebo`, and `ROS 2`. |
+| **Lagari Aerospace Team (BTÜ)** | Autonomous UAV | Autonomous flight mission architecture and SITL/HITL simulations powered by `PX4` and `MAVLink`. |
+| **BookLab System** | Backend · Web | Academic laboratory reservation and automation platform developed with `Django` and relational database workflows. |
+| **SpaceWar & KYK Management** | Web · Automation | 2D HTML5 Canvas game featuring FSM enemy AI & wave logic, plus a student dormitory registration and management suite. |
 
 ---
 
-## 📊 GitHub Stats
+## Tech Stack
+
+<sub>Click any icon to visit its official homepage or documentation.</sub>
+
+<!--
+  TIP: Yeni bir teknoloji eklemek için ilgili tablodaki bir <td>...</td> bloğunu kopyalayıp
+  href, src ve etiket adını değiştirmen yeterli.
+-->
+
+### Languages
+
+<table>
+  <tr>
+    <td align="center" width="96">
+      <a href="https://en.cppreference.com/w/c" target="_blank" rel="noreferrer">
+        <img src="https://skillicons.dev/icons?i=c&theme=dark" width="44" height="44" alt="C" />
+        <br /><sub><b>C</b></sub>
+      </a>
+    </td>
+    <td align="center" width="96">
+      <a href="https://isocpp.org/" target="_blank" rel="noreferrer">
+        <img src="https://skillicons.dev/icons?i=cpp&theme=dark" width="44" height="44" alt="C++" />
+        <br /><sub><b>C++</b></sub>
+      </a>
+    </td>
+    <td align="center" width="96">
+      <a href="https://www.python.org/" target="_blank" rel="noreferrer">
+        <img src="https://skillicons.dev/icons?i=py&theme=dark" width="44" height="44" alt="Python" />
+        <br /><sub><b>Python</b></sub>
+      </a>
+    </td>
+    <td align="center" width="96">
+      <a href="https://dev.java/" target="_blank" rel="noreferrer">
+        <img src="https://skillicons.dev/icons?i=java&theme=dark" width="44" height="44" alt="Java" />
+        <br /><sub><b>Java</b></sub>
+      </a>
+    </td>
+    <td align="center" width="96">
+      <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
+        <img src="https://skillicons.dev/icons?i=js&theme=dark" width="44" height="44" alt="JavaScript" />
+        <br /><sub><b>JavaScript</b></sub>
+      </a>
+    </td>
+    <td align="center" width="96">
+      <a href="https://www.php.net/" target="_blank" rel="noreferrer">
+        <img src="https://skillicons.dev/icons?i=php&theme=dark" width="44" height="44" alt="PHP" />
+        <br /><sub><b>PHP</b></sub>
+      </a>
+    </td>
+    <td align="center" width="96">
+      <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer">
+        <img src="https://skillicons.dev/icons?i=bash&theme=dark" width="44" height="44" alt="Bash" />
+        <br /><sub><b>Bash</b></sub>
+      </a>
+    </td>
+  </tr>
+</table>
+
+### Autonomous Systems & Robotics
+
+<table>
+  <tr>
+    <td align="center" width="96">
+      <a href="https://px4.io/" target="_blank" rel="noreferrer">
+        <img src="assets/icons/px4.svg" width="44" height="44" alt="PX4 Autopilot" />
+        <br /><sub><b>PX4</b></sub>
+      </a>
+    </td>
+    <td align="center" width="96">
+      <a href="https://mavlink.io/" target="_blank" rel="noreferrer">
+        <img src="assets/icons/mavlink.svg" width="44" height="44" alt="MAVLink" />
+        <br /><sub><b>MAVLink</b></sub>
+      </a>
+    </td>
+    <td align="center" width="96">
+      <a href="https://ardupilot.org/" target="_blank" rel="noreferrer">
+        <img src="assets/icons/ardupilot.svg" width="44" height="44" alt="ArduPilot" />
+        <br /><sub><b>ArduPilot</b></sub>
+      </a>
+    </td>
+    <td align="center" width="96">
+      <a href="https://www.ardusub.com/" target="_blank" rel="noreferrer">
+        <img src="assets/icons/ardusub.svg" width="44" height="44" alt="ArduSub" />
+        <br /><sub><b>ArduSub</b></sub>
+      </a>
+    </td>
+    <td align="center" width="96">
+      <a href="https://docs.ros.org/" target="_blank" rel="noreferrer">
+        <img src="assets/icons/ros2.svg" width="44" height="44" alt="ROS 2" />
+        <br /><sub><b>ROS 2</b></sub>
+      </a>
+    </td>
+    <td align="center" width="96">
+      <a href="https://gazebosim.org/" target="_blank" rel="noreferrer">
+        <img src="assets/icons/gazebo.svg" width="44" height="44" alt="Gazebo" />
+        <br /><sub><b>Gazebo</b></sub>
+      </a>
+    </td>
+  </tr>
+</table>
+
+### Embedded & Hardware
+
+<table>
+  <tr>
+    <td align="center" width="96">
+      <a href="https://www.st.com/en/microcontrollers-microprocessors/stm32-32-bit-arm-cortex-mcus.html" target="_blank" rel="noreferrer">
+        <img src="assets/icons/stm32.svg" width="44" height="44" alt="STM32" />
+        <br /><sub><b>STM32</b></sub>
+      </a>
+    </td>
+    <td align="center" width="96">
+      <a href="https://www.freertos.org/" target="_blank" rel="noreferrer">
+        <img src="assets/icons/freertos.svg" width="44" height="44" alt="FreeRTOS" />
+        <br /><sub><b>FreeRTOS</b></sub>
+      </a>
+    </td>
+    <td align="center" width="96">
+      <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer">
+        <img src="https://skillicons.dev/icons?i=arduino&theme=dark" width="44" height="44" alt="Arduino" />
+        <br /><sub><b>Arduino</b></sub>
+      </a>
+    </td>
+    <td align="center" width="96">
+      <a href="https://www.orangepi.org/" target="_blank" rel="noreferrer">
+        <img src="assets/icons/orangepi.svg" width="44" height="44" alt="Orange Pi" />
+        <br /><sub><b>Orange Pi</b></sub>
+      </a>
+    </td>
+    <td align="center" width="96">
+      <a href="https://www.labcenter.com/" target="_blank" rel="noreferrer">
+        <img src="assets/icons/proteus.svg" width="44" height="44" alt="Proteus" />
+        <br /><sub><b>Proteus</b></sub>
+      </a>
+    </td>
+  </tr>
+</table>
+
+### Web, Backend & Infrastructure
+
+<table>
+  <tr>
+    <td align="center" width="96">
+      <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer">
+        <img src="https://skillicons.dev/icons?i=django&theme=dark" width="44" height="44" alt="Django" />
+        <br /><sub><b>Django</b></sub>
+      </a>
+    </td>
+    <td align="center" width="96">
+      <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noreferrer">
+        <img src="https://skillicons.dev/icons?i=html&theme=dark" width="44" height="44" alt="HTML5" />
+        <br /><sub><b>HTML5</b></sub>
+      </a>
+    </td>
+    <td align="center" width="96">
+      <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noreferrer">
+        <img src="https://skillicons.dev/icons?i=css&theme=dark" width="44" height="44" alt="CSS3" />
+        <br /><sub><b>CSS3</b></sub>
+      </a>
+    </td>
+    <td align="center" width="96">
+      <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer">
+        <img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="44" height="44" alt="PostgreSQL" />
+        <br /><sub><b>PostgreSQL</b></sub>
+      </a>
+    </td>
+    <td align="center" width="96">
+      <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
+        <img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="44" height="44" alt="MySQL" />
+        <br /><sub><b>MySQL</b></sub>
+      </a>
+    </td>
+    <td align="center" width="96">
+      <a href="https://www.docker.com/" target="_blank" rel="noreferrer">
+        <img src="https://skillicons.dev/icons?i=docker&theme=dark" width="44" height="44" alt="Docker" />
+        <br /><sub><b>Docker</b></sub>
+      </a>
+    </td>
+    <td align="center" width="96">
+      <a href="https://www.kernel.org/" target="_blank" rel="noreferrer">
+        <img src="https://skillicons.dev/icons?i=linux&theme=dark" width="44" height="44" alt="Linux" />
+        <br /><sub><b>Linux</b></sub>
+      </a>
+    </td>
+    <td align="center" width="96">
+      <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
+        <img src="https://skillicons.dev/icons?i=git&theme=dark" width="44" height="44" alt="Git" />
+        <br /><sub><b>Git</b></sub>
+      </a>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Currently Listening
 
 <div align="center">
-  <img src="assets/stats-card.svg" height="175" alt="GitHub Stats" />
-  &nbsp;&nbsp;
-  <img src="assets/langs-card.svg" height="175" alt="Top Languages" />
-</div>
-
-<div align="center">
-  <img src="profile-summary-card-output/github_dark/0-profile-details.svg" width="96%" alt="Profile Details" />
+  <!-- SONG_LINK_START -->
+  <a href="https://open.spotify.com/track/2VEZx7NWsZ1D0eJ4uv5Fym" target="_blank" rel="noreferrer">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/song-of-the-day-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/song-of-the-day-light.svg" />
+      <img src="assets/song-of-the-day-dark.svg" width="480" alt="Song of the Day — Veridis Quo by Daft Punk" />
+    </picture>
+  </a>
+  <!-- SONG_LINK_END -->
 </div>
 
 ---
-
-## 📡 Live Feed
-
-<!-- HISTORY_START -->
-### 📅 On This Day
-
-**December 24 — 2021:** Burmese military forces killed at least 40 civilians during the Mo So massacre in Kayah State, Myanmar.  
-🔗 [Read on Wikipedia](https://en.wikipedia.org/wiki/Tatmadaw)
-<details>
-<summary>🇹🇷 Türkçe Çevirisi</summary>
-
-**December 24 — 2021: Burmese military forces killed at least 40 civilians during the Mo So massacre in Kayah State, Myanmar.**
-
-</details>
-
-*Updated: 2026-12-24 18:02 UTC*
-<!-- HISTORY_END -->
-
----
-
-## 🐍 Contribution Snake
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/resitasrav/resitasrav/output/drone-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/resitasrav/resitasrav/output/drone-snake-light.svg">
+    <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/resitasrav/resitasrav/output/drone-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/resitasrav/resitasrav/output/drone-snake-light.svg" />
     <img alt="Contribution Snake" src="https://raw.githubusercontent.com/resitasrav/resitasrav/output/drone-snake-dark.svg" />
   </picture>
-</div>
-
----
-
-<div align="center">
-
-*"The future belongs to autonomous systems — and autonomous systems are shaped by precise algorithms."*
-
 </div>

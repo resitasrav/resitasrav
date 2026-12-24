@@ -130,7 +130,7 @@ def _stat_row(x, y, label, value, icon):
 
 # ── Render stats card ─────────────────────────────────────────────────────────
 def render_stats_card(s: dict) -> str:
-    W, H = 380, 175
+    W, H = 380, 192
     rows = [
         ("Total Commits (this year)", s["commits"],  "◉"),
         ("Pull Requests",             s["prs"],      "⤴"),

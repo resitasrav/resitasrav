@@ -1,0 +1,14 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ROS 2">
+  <rect width="48" height="48" rx="11" fill="#242938"/>
+  <rect x="0.75" y="0.75" width="46.5" height="46.5" rx="10.25" stroke="#e2e8f0" stroke-opacity="0.2" stroke-width="1.5"/>
+  <!-- Iconic 3x3 ROS 2 dot matrix -->
+  <circle cx="14" cy="14" r="3.4" fill="#e2e8f0"/>
+  <circle cx="24" cy="14" r="3.4" fill="#e2e8f0"/>
+  <circle cx="34" cy="14" r="3.4" fill="#e2e8f0"/>
+  <circle cx="14" cy="24" r="3.4" fill="#e2e8f0"/>
+  <circle cx="24" cy="24" r="3.4" fill="#38bdf8"/>
+  <circle cx="34" cy="24" r="3.4" fill="#e2e8f0"/>
+  <circle cx="14" cy="34" r="3.4" fill="#e2e8f0"/>
+  <circle cx="24" cy="34" r="3.4" fill="#e2e8f0"/>
+  <circle cx="34" cy="34" r="3.4" fill="#38bdf8"/>
+</svg>

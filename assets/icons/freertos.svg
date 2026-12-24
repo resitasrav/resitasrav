@@ -1,0 +1,9 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="FreeRTOS">
+  <rect width="48" height="48" rx="11" fill="#242938"/>
+  <rect x="0.75" y="0.75" width="46.5" height="46.5" rx="10.25" stroke="#ef4444" stroke-opacity="0.35" stroke-width="1.5"/>
+  <!-- Real-Time Scheduler Rings -->
+  <circle cx="24" cy="22" r="11" stroke="#f87171" stroke-width="2.2"/>
+  <path d="M24 15 V22 L29 25" stroke="#fca5a5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="12" y="33" width="24" height="8" rx="3" fill="#dc2626"/>
+  <text x="24" y="39.2" fill="#ffffff" font-family="Segoe UI,Arial,sans-serif" font-size="6.5" font-weight="800" text-anchor="middle">RTOS</text>
+</svg>

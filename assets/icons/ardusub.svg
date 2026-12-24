@@ -1,0 +1,12 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ArduSub">
+  <rect width="48" height="48" rx="11" fill="#242938"/>
+  <rect x="0.75" y="0.75" width="46.5" height="46.5" rx="10.25" stroke="#06b6d4" stroke-opacity="0.35" stroke-width="1.5"/>
+  <!-- Underwater ROV / Sub silhouette -->
+  <rect x="19" y="13" width="10" height="5" rx="2" fill="#06b6d4"/>
+  <rect x="11" y="18" width="26" height="12" rx="6" fill="#0891b2"/>
+  <circle cx="19" cy="24" r="2.5" fill="#e0f2fe"/>
+  <circle cx="26" cy="24" r="2.5" fill="#e0f2fe"/>
+  <circle cx="32.5" cy="24" r="1.8" fill="#7dd3fc"/>
+  <!-- Ocean waves -->
+  <path d="M10 35 Q14.5 32 19 35 T28 35 T38 35" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
+</svg>

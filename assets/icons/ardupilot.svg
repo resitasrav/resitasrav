@@ -1,0 +1,9 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ArduPilot">
+  <rect width="48" height="48" rx="11" fill="#242938"/>
+  <rect x="0.75" y="0.75" width="46.5" height="46.5" rx="10.25" stroke="#f59e0b" stroke-opacity="0.3" stroke-width="1.5"/>
+  <!-- Stylized autonomous flight delta wing -->
+  <path d="M24 10 L37 33 L24 27.5 L11 33 Z" fill="#f59e0b"/>
+  <path d="M24 10 L37 33 L24 27.5 Z" fill="#fbbf24"/>
+  <path d="M24 27.5 L24 38" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="24" cy="22" r="2.2" fill="#0f172a"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="STM32">
+  <rect width="48" height="48" rx="11" fill="#242938"/>
+  <rect x="0.75" y="0.75" width="46.5" height="46.5" rx="10.25" stroke="#3b82f6" stroke-opacity="0.35" stroke-width="1.5"/>
+  <!-- MCU Pins -->
+  <path d="M18 9 V13 M24 9 V13 M30 9 V13 M18 35 V39 M24 35 V39 M30 35 V39 M9 18 H13 M9 24 H13 M9 30 H13 M35 18 H39 M35 24 H39 M35 30 H39" stroke="#60a5fa" stroke-width="2" stroke-linecap="round"/>
+  <!-- MCU Package -->
+  <rect x="13" y="13" width="22" height="22" rx="4" fill="#1d4ed8"/>
+  <text x="24" y="23" fill="#ffffff" font-family="Segoe UI,Arial,sans-serif" font-size="8.5" font-weight="800" text-anchor="middle">STM</text>
+  <text x="24" y="31.5" fill="#93c5fd" font-family="Segoe UI,Arial,sans-serif" font-size="8" font-weight="700" text-anchor="middle">32</text>
+</svg>

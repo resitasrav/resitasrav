@@ -1,0 +1,9 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Orange Pi">
+  <rect width="48" height="48" rx="11" fill="#242938"/>
+  <rect x="0.75" y="0.75" width="46.5" height="46.5" rx="10.25" stroke="#fb923c" stroke-opacity="0.35" stroke-width="1.5"/>
+  <!-- Stylized Orange Citrus + Leaf -->
+  <circle cx="24" cy="26" r="12" fill="#f97316"/>
+  <circle cx="24" cy="26" r="8.5" fill="#fb923c"/>
+  <path d="M24 14 C25 10, 30 9, 32 11 C30 14, 26 15, 24 14 Z" fill="#22c55e"/>
+  <text x="24" y="29.5" fill="#ffffff" font-family="Segoe UI,Arial,sans-serif" font-size="9" font-weight="800" text-anchor="middle">π</text>
+</svg>
