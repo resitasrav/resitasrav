@@ -238,11 +238,11 @@
 
 <div align="center">
   <!-- SONG_LINK_START -->
-  <a href="https://open.spotify.com/track/2VEZx7NWsZ1D0eJ4uv5Fym" target="_blank" rel="noreferrer">
+  <a href="https://www.youtube.com/watch?v=AdQ3JDLlmPI&amp;list=RDAdQ3JDLlmPI&amp;start_radio=1" target="_blank" rel="noreferrer">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/song-of-the-day-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="assets/song-of-the-day-light.svg" />
-      <img src="assets/song-of-the-day-dark.svg" width="480" alt="Song of the Day — Veridis Quo by Daft Punk" />
+      <img src="assets/song-of-the-day-dark.svg" width="480" alt="Song of the Day — Main Title by Ramin Djawadi · Game of Thrones" />
     </picture>
   </a>
   <!-- SONG_LINK_END -->
