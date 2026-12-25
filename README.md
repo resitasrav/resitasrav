@@ -238,11 +238,11 @@
 
 <div align="center">
   <!-- SONG_LINK_START -->
-  <a href="https://www.youtube.com/watch?v=AdQ3JDLlmPI&amp;list=RDAdQ3JDLlmPI&amp;start_radio=1" target="_blank" rel="noreferrer">
+  <a href="https://www.youtube.com/watch?v=1yx1aV7Av2M&amp;list=RDAdQ3JDLlmPI&amp;index=2" target="_blank" rel="noreferrer">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/song-of-the-day-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="assets/song-of-the-day-light.svg" />
-      <img src="assets/song-of-the-day-dark.svg" width="480" alt="Song of the Day — Main Title by Ramin Djawadi · Game of Thrones" />
+      <img src="assets/song-of-the-day-dark.svg" width="480" alt="Song of the Day — Game of Thrones by 2CELLOS · Live at Sydney Opera House" />
     </picture>
   </a>
   <!-- SONG_LINK_END -->
