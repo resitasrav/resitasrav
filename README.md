@@ -41,14 +41,16 @@
 
 ## Tech Stack
 
-<sub>Click any icon to visit its official homepage or documentation.</sub>
+<sub>Expand a category and click any icon to visit its official homepage or documentation.</sub>
 
 <!--
   TIP: Yeni bir teknoloji eklemek için ilgili tablodaki bir <td>...</td> bloğunu kopyalayıp
   href, src ve etiket adını değiştirmen yeterli.
 -->
 
-### Languages
+<details>
+<summary><b>Languages</b> &nbsp;<sub>(C · C++ · Python · Java · JavaScript · PHP · Bash)</sub></summary>
+<br />
 
 <table>
   <tr>
@@ -97,7 +99,11 @@
   </tr>
 </table>
 
-### Autonomous Systems & Robotics
+</details>
+
+<details>
+<summary><b>Autonomous Systems &amp; Robotics</b> &nbsp;<sub>(PX4 · MAVLink · ArduPilot · ArduSub · ROS 2 · Gazebo)</sub></summary>
+<br />
 
 <table>
   <tr>
@@ -140,7 +146,11 @@
   </tr>
 </table>
 
-### Embedded & Hardware
+</details>
+
+<details>
+<summary><b>Embedded &amp; Hardware</b> &nbsp;<sub>(STM32 · FreeRTOS · Arduino · Orange Pi · Proteus)</sub></summary>
+<br />
 
 <table>
   <tr>
@@ -177,7 +187,11 @@
   </tr>
 </table>
 
-### Web, Backend & Infrastructure
+</details>
+
+<details>
+<summary><b>Web, Backend &amp; Infrastructure</b> &nbsp;<sub>(Django · HTML5 · CSS3 · PostgreSQL · MySQL · Docker · Linux · Git)</sub></summary>
+<br />
 
 <table>
   <tr>
@@ -231,6 +245,8 @@
     </td>
   </tr>
 </table>
+
+</details>
 
 ---
 
